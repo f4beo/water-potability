@@ -26,7 +26,7 @@ try:
     if hasattr(pipeline, 'steps'):
         print(f"Number of steps: {len(pipeline.steps)}")
         for i, (name, step) in enumerate(pipeline.steps):
-            print(f"  Step {i}: {name} - {type(step)}")
+            print(f"  Step {i+1}: {name} - {type(step)}")
             
             # Check if this is the classifier step
             if hasattr(step, 'predict'):
