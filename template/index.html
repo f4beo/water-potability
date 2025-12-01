@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Potability Predictor</title>
+        <link rel='stylesheet' href='./style.css'></link>
+</head>
+<body>
+     <div class="container">
+        <header>
+            <h1>💧 AI Water Potability Predictor</h1>
+            <p class="subtitle">Machine Learning Model for Water Safety Assessment</p>
+        </header>
+        
+        <div class="model-status" id="modelStatus">Checking model status...</div>
+        
+        <div class="input-grid">
+            <div class="input-group"><label>pH Value (0-14)</label><input type="number" id="ph" step="0.1" min="0" max="14"></div>
+            <div class="input-group"><label>Hardness (mg/L)</label><input type="number" id="hardness"></div>
+            <div class="input-group"><label>Total Dissolved Solids (mg/L)</label><input type="number" id="solids"></div>
+            <div class="input-group"><label>Chloramines (ppm)</label><input type="number" id="chloramines" step="0.1"></div>
+            <div class="input-group"><label>Sulfate (mg/L)</label><input type="number" id="sulfate"></div>
+            <div class="input-group"><label>Conductivity (μS/cm)</label><input type="number" id="conductivity"></div>
+            <div class="input-group"><label>Organic Carbon (mg/L)</label><input type="number" id="organic_carbon" step="0.1"></div>
+            <div class="input-group"><label>Trihalomethanes (μg/L)</label><input type="number" id="trihalomethanes"></div>
+            <div class="input-group"><label>Turbidity (NTU)</label><input type="number" id="turbidity" step="0.1"></div>
+        </div>
+        
+        <div class="buttons">
+            <button class="predict-btn" id="predictBtn">🔮 Get AI Prediction</button>
+            <button class="reset-btn" id="resetBtn">🔄 Reset Form</button>
+        </div>
+        
+        <div class="loading" id="loadingDiv">
+            <div>🤖 AI Model Processing...</div>
+            <div style="font-size: 14px; margin-top: 5px;">Analyzing water quality parameters</div>
+        </div>
+        
+        <div class="result-card result-default" id="resultCard">
+            <div class="result-icon">💧</div>
+            <div class="result-title">Ready for Analysis</div>
+            <div class="result-message">Enter water quality parameters above and click "Get AI Prediction"</div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 30px; color: #636e72; font-size: 14px;">
+            <p>This system uses a trained machine learning pipeline to predict water potability</p>
+            <p>Model: imblearn.pipeline.Pipeline | Server: Flask</p>
+        </div>
+    </div>
+
+
+    <script src='./script.js'> </script>
+</body>
+</html>
